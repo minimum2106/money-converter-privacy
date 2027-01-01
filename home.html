@@ -1,0 +1,59 @@
+---
+layout: null
+permalink: /home/
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Money Converter for Chrome</title>
+  <meta name="description" content="Select a price on any website and see it in your own currency.">
+  <link rel="icon" href="{{ '/icon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ '/style.css' | relative_url }}">
+</head>
+<body>
+  <header class="home"><a class="brand" href="{{ '/home/' | relative_url }}"><img src="{{ '/icon.svg' | relative_url }}" alt="">Money Converter</a></header>
+  <main class="home">
+    <h1>See any price in your currency.</h1>
+    <p>A Chrome extension that converts a price as soon as you select it, on any website.</p>
+    {% if site.store_url != "" %}<a class="cta" href="{{ site.store_url }}">Add to Chrome</a>{% else %}<p class="cta">Coming soon to the Chrome Web Store</p>{% endif %}
+
+    <p class="demo"><mark>2,090,000 đ</mark> <span>€75.79</span></p>
+
+    <section class="feature">
+      <div>
+        <h2>Click for the full converter</h2>
+        <p>Change either currency, check the exchange rate and copy the result without leaving the page.</p>
+      </div>
+      <img src="{{ '/images/converter.png' | relative_url }}" width="368" height="237" alt="The converter open below a selected price of 2,090,000 dong, showing 75.79 euros, the exchange rate and a Copy button.">
+    </section>
+
+    <section class="feature">
+      <div>
+        <h2>Convert any amount</h2>
+        <p>Open the extension from the toolbar to see one amount in several of its 31 currencies.</p>
+      </div>
+      <img src="{{ '/images/popup.png' | relative_url }}" width="360" height="360" loading="lazy" alt="The popup converting 100 US dollars to euros, pounds, yen and dong.">
+    </section>
+
+    <section class="feature">
+      <div>
+        <h2>Or convert every price on a page</h2>
+        <p>Turn on automatic conversion in Settings, and your currency appears next to each price.</p>
+      </div>
+      <ul class="prices">
+        <li>Paper desk lamp <span>2,090,000 đ (€75.79)</span></li>
+        <li>Stoneware mug <span>£18.00 (€21.60)</span></li>
+        <li>Canvas day bag <span>$64.00 (€60.36)</span></li>
+      </ul>
+    </section>
+
+    <section class="plain">
+      <h2>Your browsing stays yours</h2>
+      <p>Prices are converted inside your browser. Pages and prices are never sent anywhere, and there are no accounts, ads or tracking. <a href="{{ '/' | relative_url }}">Read the privacy policy</a></p>
+    </section>
+  </main>
+  <footer>Reference rates from <a href="https://frankfurter.dev/">Frankfurter</a>. Your bank or card may charge a slightly different amount.</footer>
+</body>
+</html>
