@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <!-- The light edge keeps the icon visible on dark toolbars -->
+  <rect width="128" height="128" rx="28" fill="#f3f3f3"/>
+  <rect x="7" y="7" width="114" height="114" rx="22" fill="#111"/>
+  <path transform="translate(16 16) scale(4)" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"
+    d="M12 2.5v19M16.5 6H10a3 3 0 0 0 0 6h4a3 3 0 0 1 0 6H7"/>
+</svg>
